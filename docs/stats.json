@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T03:19:54.323Z",
+  "updatedAt": "2026-12-02T11:27:04.836Z",
   "projects": [
     {
       "slug": "project-brain-byte",
       "label": "Project Brain Byte",
       "description": "Everyday science and tech, explained in under a minute — an anonymous short-form channel tracked here for an open metrics experiment.",
-      "totalViews": 4182,
+      "totalViews": 4183,
       "videoCount": 16,
       "videos": [
         {
@@ -60,7 +60,7 @@
         },
         {
           "episode": 11,
-          "views": 98,
+          "views": 99,
           "likes": 0
         },
         {
